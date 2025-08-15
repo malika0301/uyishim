@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+header{
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  position: fixed;
+  top: 0;
+}
+.container{
+width: 1440px;
+margin: auto;
+padding: auto;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul li a img{
+    width: 15px;
+    height: 15px;
+}
+.hero{
+    display: flex;
+        align-items: center;
+        justify-content: space-between;
+}
+.hero-img{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.hero h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: white;
+}
+.hero p{
+    font-size: 24px;
+    color: gray;
+}
+#hero{
+    margin-top: 70px;
+    background-color: #212844;
+        width: 100%;
+        height: 316px;
+       
+}
+.menus{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+.card{
+    margin-top: 50px;
+    width: 227px;
+    height: 310px;
+    background-color:white;
+    padding-left: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.card h4{
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+.card p{
+    font-size: 14px;
+    padding-bottom: 10px;
+}
+.card p del{
+    color: grey;
+    padding-left: 10px;
+}
+.card .pp{
+    color: green;
+    padding-bottom: 10px;
+}
+
+.card img{
+padding-left: 20px;
+padding-top: 10px;
+}
+ .card .t1{
+    padding-left: 50px;
+    padding-top: 20px;
+    padding-bottom: 15px;
+}
+.card .t5{
+    padding-top: 0px;
+}
+.card:hover{
+    box-shadow: 5px 5px 10px cornflowerblue;
+transition: 0.5s;
+    
+}
+.off{
+    background-color:dodgerblue;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: -200px;
+    margin-left: -135px;
+}
+.krug{
+    background-color:white;
+}
+.krug h2{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.krug .abc{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.krug1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.krug .krug1 .k1{
+    background-color: white;
+    width: 132px;
+    height: 172px;
+    text-align: center;
+
+}
+.k1 h3{
+    margin-top: 10px;
+}
+.kv img{
+   width: 100%;
+   height: 100%;
+}
+.k1 .kv .k12{
+    width: 70px;
+}
+.kv{
+    background-color:#F5F5F5 ;
+    width: 132px;
+    height: 132px;
+    border-radius: 66px;
+    overflow: hidden;
+}
